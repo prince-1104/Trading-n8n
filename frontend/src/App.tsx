@@ -8,7 +8,7 @@ export default function App(){
     <BrowserRouter>
     <Routes>
 
-      <Route path='/create-workflow' element={<CreateWorkFlow/>} />
+      <Route path='/workflow' element={<CreateWorkFlow/>} />
               
       </Routes>
     </BrowserRouter>
